@@ -5,6 +5,7 @@
 - 📫 How to reach me: hello@quofles.me
 
 ## 👩‍💻 Professional Experience:
+- Data/Consulting Lead - Dalgo/Project Tech4Dev
 - Data Lead - Athena Infonomics
 - Senior Analyst - PayPal 
 - Associate - JP Morgan Chase
