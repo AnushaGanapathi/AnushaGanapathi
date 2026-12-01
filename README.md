@@ -1,5 +1,5 @@
 # 👋 Hi, I’m Anusha!
-- 👩‍💻 I am currently working as a Data Lead in Athena Infonomics, an Impact Solutions group.
+- 👩‍💻 I am currently working as the Data Consulting Lead at Dalgo (Project Tech4Dev).
 - 👩‍🎓 I have a Master's in Applied Social Data Science from the London School of Economics 
 - 🌱 I’m always learning Python, R, and GIS
 - 📫 How to reach me: hello@quofles.me
